@@ -1,0 +1,68 @@
+[
+  {
+    "id": "c1",
+    "name": "GreenCycle Recycling Center",
+    "type": "recycling",
+    "lat": 40.7128,
+    "lng": -74.0060,
+    "address": "123 Green St, Example City",
+    "hours": "Mon–Sat, 8:00 AM – 6:00 PM",
+    "accepted_types": ["Plastic", "Paper", "Glass", "Metal"],
+    "phone": "+1-555-0101"
+  },
+  {
+    "id": "c2",
+    "name": "TechRecover E-Waste Facility",
+    "type": "e_waste",
+    "lat": 40.7357,
+    "lng": -73.9905,
+    "address": "45 Circuit Ave, Example City",
+    "hours": "Mon–Fri, 9:00 AM – 5:00 PM",
+    "accepted_types": ["Electronics", "Batteries", "Appliances"],
+    "phone": "+1-555-0102"
+  },
+  {
+    "id": "c3",
+    "name": "SafeDispose Hazardous Waste Center",
+    "type": "hazardous",
+    "lat": 40.6892,
+    "lng": -74.0445,
+    "address": "9 Caution Rd, Example City",
+    "hours": "Tue–Sat, 8:00 AM – 4:00 PM",
+    "accepted_types": ["Batteries", "Chemicals", "Paint", "Bulbs"],
+    "phone": "+1-555-0103"
+  },
+  {
+    "id": "c4",
+    "name": "EarthCompost Organic Waste Facility",
+    "type": "organic",
+    "lat": 40.7484,
+    "lng": -73.9857,
+    "address": "77 Compost Ln, Example City",
+    "hours": "Daily, 7:00 AM – 7:00 PM",
+    "accepted_types": ["Food Waste", "Garden Waste", "Compostables"],
+    "phone": "+1-555-0104"
+  },
+  {
+    "id": "c5",
+    "name": "CityLoop Recycling Depot",
+    "type": "recycling",
+    "lat": 40.7580,
+    "lng": -73.9855,
+    "address": "200 Loop Blvd, Example City",
+    "hours": "Mon–Sun, 8:00 AM – 8:00 PM",
+    "accepted_types": ["Plastic", "Cardboard", "Metal"],
+    "phone": "+1-555-0105"
+  },
+  {
+    "id": "c6",
+    "name": "ReVolt Battery & E-Waste Point",
+    "type": "e_waste",
+    "lat": 40.7061,
+    "lng": -74.0086,
+    "address": "12 Volt St, Example City",
+    "hours": "Mon–Fri, 10:00 AM – 6:00 PM",
+    "accepted_types": ["Batteries", "Phones", "Laptops"],
+    "phone": "+1-555-0106"
+  }
+]
